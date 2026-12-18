@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Yuki Personal MCP privacy policy</title>
+<meta name="claude:search" content="A short privacy policy for a personal, single-user app that connects one person's own Pinterest account to an AI assistant through MCP. It explains what data is accessed, where tokens are stored, that nothing is shared with third parties, and how access is revoked. Plain black-on-white memo layout in English with a Japanese summary.">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#111);--ink:light-dark(#111,#eee);--mute:light-dark(#555,#aaa);--rule:light-dark(#ddd,#333)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Georgia,"Times New Roman","Hiragino Mincho ProN",serif;overflow-x:clip}
+main{max-width:680px;margin:0 auto;padding:56px 20px 80px}
+h1{font:700 36px/1.1 -apple-system,"Helvetica Neue",Arial,sans-serif;margin:0 0 8px}
+h2{font:700 19px/1.3 -apple-system,"Helvetica Neue",Arial,sans-serif;margin:36px 0 8px}
+.date{color:var(--mute);font-size:15px;margin:0 0 28px}
+ul{padding-left:1.2em}li{margin:4px 0}
+hr{border:0;border-top:1px solid var(--rule);margin:48px 0}
+</style>
+</head>
+<body>
+<main>
+<h1>Privacy policy</h1>
+<p class="date">Yuki Personal MCP · Last updated: December 18, 2026</p>
+
+<p>Yuki Personal MCP ("the app") is a personal tool that connects my own Pinterest account to Claude, an AI assistant, through the Model Context Protocol (MCP). This policy explains what data the app handles.</p>
+
+<h2>Who uses the app</h2>
+<p>The app is used only by its developer, one person, for personal use. It is not offered to other users, and no other Pinterest accounts are connected.</p>
+
+<h2>Data the app accesses</h2>
+<ul>
+<li>My own Pinterest account information, boards and Pins, through the Pinterest API v5 with the OAuth 2.0 scopes I approve.</li>
+<li>Content I choose to create, such as new Pins or boards, when I ask the assistant to do so.</li>
+</ul>
+<p>The app does not access other users' private data, and it never collects passwords or session cookies.</p>
+
+<h2>How data is stored</h2>
+<ul>
+<li>OAuth access and refresh tokens and the app credentials are stored only in the macOS Keychain on my own computer.</li>
+<li>Pinterest data is fetched on demand to answer my requests and is not kept in a separate database.</li>
+</ul>
+
+<h2>Sharing</h2>
+<p>The app does not sell, rent or share Pinterest data with any third party. Data retrieved from Pinterest is shown only to me, within my own assistant session.</p>
+
+<h2>Retention and deletion</h2>
+<p>I can revoke the app's access at any time in Pinterest settings or by deleting the stored tokens. When access is revoked, the stored tokens are deleted.</p>
+
+<h2>Changes</h2>
+<p>If this policy changes, the date at the top of this page will be updated.</p>
+
+<hr>
+
+<h2 lang="ja">プライバシーポリシー（日本語）</h2>
+<div lang="ja">
+<p>本アプリ（Yuki Personal MCP）は、開発者本人のPinterestアカウントを、AIアシスタントのClaudeにMCPで接続する個人利用専用のツールです。</p>
+<ul>
+<li>利用者は開発者本人だけです。</li>
+<li>本人が承認したOAuthの範囲で、本人のアカウント情報・ボード・ピンにアクセスします。ほかのユーザーの非公開データにはアクセスしません。</li>
+<li>トークンなどの認証情報は、本人のMac上のKeychainにだけ保存します。</li>
+<li>Pinterestのデータを第三者に販売・提供することはありません。</li>
+<li>アクセスは、Pinterestの設定から、または保存したトークンを削除することで、いつでも取り消せます。</li>
+</ul>
+</div>
+</main>
+</body>
+</html>
